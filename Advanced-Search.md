@@ -1,5 +1,7 @@
 For our advanced search we created the fields 'Artist', 'Year' and 'Song' that let the user search in several fields at a time. 
-*Picture of search fiels*
+
+<img src="https://github.com/Romiiii/lyrics_search_engine/blob/master/Advanced_Search.png" width="500px">
+
 This was done by simply adjusting the query we send to elasticsearch and works accurately. 
 
 
